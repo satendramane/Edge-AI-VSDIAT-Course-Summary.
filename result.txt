@@ -1,0 +1,20 @@
+Sample 1
+Predicted = 15.75 | Actual = 16.46
+Sample 2
+Predicted = 12.03 | Actual = 13.17
+Sample 3
+Predicted = 33.00 | Actual = 32.81
+Sample 4
+Predicted = 41.91 | Actual = 41.31
+Sample 5
+Predicted = 16.24 | Actual = 16.69
+Sample 6
+Predicted = 23.39 | Actual = 23.79
+Sample 7
+Predicted = 23.77 | Actual = 24.30
+Sample 8
+Predicted = 28.79 | Actual = 28.67
+Sample 9
+Predicted = 18.12 | Actual = 19.52
+Sample 10
+Predicted = 28.65 | Actual = 28.06
