@@ -173,5 +173,3 @@ The results show that machine learning models can be deployed on embedded system
 - Implement fixed-point arithmetic for embedded devices
 
 ---
-
-**Author:** Yash Prabhakar Kate
